@@ -17,7 +17,7 @@
 - **LinkedIn**: [Rayme Marques](https://www.linkedin.com/in/raymemar)
 
 ## ⚡ Datos curiosos
-- 🐱 Amo los gatos y tengo uno muy travieso que siempre me acompaña mientras trabajo.
+- 🐱 Amo los gatos.
 - 🎨 Mis hobbies son dibujar y hacer artesanías; siempre estoy buscando nuevas formas de expresar mi creatividad.
 - 👨‍💻 Me encanta resolver dudas y ayudar a mis amigos con temas de programación; ¡aprender juntos es lo mejor!
 
